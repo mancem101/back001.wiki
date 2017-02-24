@@ -9,7 +9,7 @@ As plataformas online utilizadas são as seguintes:
 Adicionalmente, dois recursos físicos:
 
 * HD externo: capacidade de 500GB. 
-* HD notebook: capacidade 169GB. 
+* HD notebook: capacidade 160GB. 
 
 ## GIT HUB ##
 Repositório para os principais arquivos de consulta para o Internato.
