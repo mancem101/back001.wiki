@@ -3,7 +3,7 @@
 As plataformas online utilizadas são as seguintes: 
 
 * Git Hub: até 25MB/arquivo. 
-* Google Drive: capacidade total 25GB. 
+* Google Drive: capacidade total 15GB. 
 * Dropbox: capacidade total 2GB. 
 
 Adicionalmente, dois recursos físicos:
